@@ -20,3 +20,8 @@ This section contains instructions for installing and configuring the Eclipse ID
 1. Put **FindBugs** in the _Find_ box and click _Go_
 1. The **FindBugs Eclipse Plugin 3.0.1** result should be at or near the top; click its _Install_ button
 1. Click the _Install Now_ button at the bottom of the marketplace window and continue until the plugins are installed and Eclipse restarts
+
+To verify instillation of the plugins choose _Help -> Instillation Details_. It should look similar this:
+![details](http://i.imgur.com/jgC8JYf.png)
+
+You may find it more convenient to download the zip package instead of the installer. It can be useful to have a clean version of eclipse to keep installed plugins for different kinds of development, such as Android or Ceylon, separate. This is just a matter of preference. 
