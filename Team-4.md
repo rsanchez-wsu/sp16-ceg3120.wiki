@@ -1,3 +1,5 @@
 Team 4's Members: 
-Matthew Gross,
+
+Matthew Gross
+
 Zach Wells
