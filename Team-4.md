@@ -1,9 +1,11 @@
 Team 4's Members: 
 
-Matthew Gross ()
+1. Matthew Gross ()
 
-Alison Guyton ()
+2. Alison Guyton ()
 
-Carl Heritage (CHeritage) Team Lead
+3. Carl Heritage (CHeritage) Team Lead
 
-Zach Wells ()
+4. Zach Wells ()
+
+5. En Yi (Annie) ()
