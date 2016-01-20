@@ -1,6 +1,6 @@
 Team 4's Members: 
 
-1. Jan Cabonce ()
+1. Jan Cabonce (jcabonce)
 
 2. Matthew Gross (mgross99)
 
