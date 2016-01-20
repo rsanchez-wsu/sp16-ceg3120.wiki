@@ -8,6 +8,6 @@ Team 4's Members:
 
 4. Carl Heritage (CHeritage) Team Lead
 
-5. Zach ()
+5. Zach Cole (GashMcNash)
 
 6. En Yi (Annie) Wu ()
