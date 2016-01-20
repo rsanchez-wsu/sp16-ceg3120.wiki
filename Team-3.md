@@ -1,6 +1,6 @@
 Kenton Dover (kentondover) (spokesperson)    
 Rhys Powell (sirelewop14)   
 Bonnie Shields (bshield14)   
-Honggan Choi   
-Todd Schock    
+Honggan Choi (redkan)    
+Todd Schock (rtschock)   
 patrick donavan (sonicprime)
