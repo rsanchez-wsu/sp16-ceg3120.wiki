@@ -1,9 +1,11 @@
-Nicholas Madden
+**Name [GetHub ID]**
 
-Christopher Campbell (spokesperson)
+Nicholas Madden [nickmadden]
 
-Logan Lindon
+Christopher Campbell [SilentC4](spokesperson) 
 
-Josh Corbin
+Logan Lindon [ltlindon]
 
-Devesh Amin
+Josh Corbin [Joshc5]
+
+Devesh Amin [GQ722]
