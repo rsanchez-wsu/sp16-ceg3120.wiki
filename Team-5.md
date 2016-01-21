@@ -1,11 +1,11 @@
-**Name [GetHub ID]**
+**Name (GetHub ID)**
 
-Nicholas Madden [nickmadden]
+Nicholas Madden (nickmadden)
 
-Christopher Campbell [SilentC4] (spokesperson) 
+Christopher Campbell (SilentC4) (spokesperson) 
 
-Logan Lindon [ltlindon]
+Logan Lindon (ltlindon)
 
-Josh Corbin [Joshc5]
+Josh Corbin (Joshc5)
 
-Devesh Amin [GQ722]
+Devesh Amin (GQ722)
