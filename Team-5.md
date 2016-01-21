@@ -1,5 +1,3 @@
-**Name (GetHub ID)**
-
 Nicholas Madden (nickmadden)
 
 Christopher Campbell (SilentC4) (spokesperson) 
