@@ -2,7 +2,7 @@
 
 Nicholas Madden [nickmadden]
 
-Christopher Campbell [SilentC4](spokesperson) 
+Christopher Campbell [SilentC4] (spokesperson) 
 
 Logan Lindon [ltlindon]
 
