@@ -15,6 +15,7 @@ Here we can brainstorm ideas on features for the application and how a user migh
 - search the JDBC database
 - Add/Remove/Edit information in the database
 - Save, commit, and the ability to backtrack if not committed
+- Flag/warn for duplicate entries
 
 ### Design
 
