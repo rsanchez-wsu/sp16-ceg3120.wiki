@@ -8,7 +8,8 @@ Here we can brainstorm ideas on features for the application and how a user migh
 - syntax and spelling checker
 - List/keep a record of previous actions such as add/remove and edits made 
 - Import/Export/Execute SQL Query files
-- User friendly connection window / wizard
+- User friendly connection window / wizard (initialize driver, login credentials, create connection)
+- Options to flag for things such as duplicate entries or missing info that is required
 
 ### Uses for the Application
 - search the JDBC database
