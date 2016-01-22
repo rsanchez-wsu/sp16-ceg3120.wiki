@@ -4,10 +4,10 @@ Here we can brainstorm ideas on features for the application and how a user migh
 - ability to save searches
 - show most recent searches
 - have an SQL editor
-- ability to have basic and advanced searches
+- ability to have basic and advanced searches (filters)
 - syntax and spelling checker
 - List/keep a record of previous actions such as add/remove and edits made 
-- Import/Export SQL Query files
+- Import/Export/Execute SQL Query files
 - User friendly connection window / wizard
 
 ### Uses for the Application
