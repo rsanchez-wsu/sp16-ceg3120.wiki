@@ -1,11 +1,13 @@
-Nicholas Madden (nickmadden)
+# Team 5 Team Members
 
-Christopher Campbell (SilentC4) (spokesperson) 
+1. Christopher Campbell (SilentC4) **[Spokesperson]**
 
-Logan Lindon (ltlindon)
+2. Nicholas Madden (nickmadden)
 
-Josh Corbin (Joshc5)
+3. Logan Lindon (ltlindon)
 
-Devesh Amin (GQ722)
+4. Josh Corbin (Joshc5)
 
-Andrew Stein (gvillestein)
+5. Devesh Amin (GQ722)
+
+6. Andrew Stein (gvillestein)
