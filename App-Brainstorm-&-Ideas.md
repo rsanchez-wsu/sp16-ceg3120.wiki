@@ -3,8 +3,11 @@ Here we can brainstorm ideas on features for the application and how a user migh
 ### Features
 - ability to save searches
 - show most recent searches
+- have an SQL editor
+- ability to have basic and advanced searches
+- syntax and spelling checker
 
-### Purpose/Use 
+### Uses for the Application
 - search the JDBC database
 
 ### Design
