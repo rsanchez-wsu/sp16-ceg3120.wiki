@@ -6,9 +6,8 @@ Here we can brainstorm ideas on features for the application and how a user migh
 - have an SQL editor
 - ability to have basic and advanced searches
 - syntax and spelling checker
+- List/keep a record of previous actions such as add/remove and edits made 
 - Import/Export SQL Query files
-- List/keep a record of previous actions such as add/remove and edits made
--
 
 ### Uses for the Application
 - search the JDBC database
