@@ -10,6 +10,7 @@ Here we can brainstorm ideas on features for the application and how a user migh
 - Import/Export/Execute SQL Query files
 - User friendly connection window / wizard (initialize driver, login credentials, create connection)
 - Options to flag for things such as duplicate entries or missing info that is required
+- A display window to allow easy viewing of what users are searching/changing 
 
 ### Uses for the Application
 - search the JDBC database
