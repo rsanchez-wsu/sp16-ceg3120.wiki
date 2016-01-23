@@ -4,3 +4,27 @@ Here we can begin to flesh out ideas from the [App Brainstorm & Ideas](https://g
 
 #### Present user history view
 As a user, when I choose the history view, I want to be presented with a window that allows me to see my most recent connections and searches. It should show me which connections and searches I have currently saved for later use and allow me to click on a search in order to view it. 
+
+#### Backup/Restore/Convert entire databases
+
+As a user, I want to be able to backup and restore databases that I am connected to.
+I should be able to click on a menu item and be presented with a wizard that walks me though the process of exporting or importing an entire database.
+Exporting: The wizard should ask for me to select a database to export, then ask me where I want to export that database to. It will then export the database as SQL files into a directory that is named after the database.
+Importing: The import process should allow me to select a collection of SQL files to import as a new database.
+
+#### A GUI that displays the database structure
+As a user I want to be able to graphically see the layout of the databases I am connected to. I want to be able to click on a database and expand its contents in a tree structure to see its tables, and be able to select which table I want to look at the contents of.
+	
+
+#### A "Users" feature. Save different user profiles within the application, storing their preferred connections to different databases.
+As a user I want to be able to have my preferences saved from my sessions. I should be able to load a profile that has my preferred connections and user history in it. This profile should be password protected.
+	
+
+#### SQL Code completion
+As a user of the SQL query editor, I would like to be prompted with SQL completion suggestions as I am writing new queries.
+
+#### SQL Query output window for query results
+As a user executing SQL queries there should be a live log window showing me the steps in my queries as they are executed, as well as displaying output from the database server.
+
+#### Ability to remove saved searches
+As a user, if I am able to save my searches, queries, and database connections, I want to be able to remove the saved items in case of mistakes or deprecation.
