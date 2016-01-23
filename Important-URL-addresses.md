@@ -6,7 +6,8 @@ Stack Overflow: http://stackoverflow.com/
 
 Databases: http://en.wikipedia.org/wiki/Database
 
-Apache Derby (javadb): http://en.wikipedia.org/wiki/Apache_Derby 
+Apache Derby (javadb): http://en.wikipedia.org/wiki/Apache_Derby
+ 
 Getting started with Derby: https://db.apache.org/derby/docs/10.10/  
 
 JDBC: http://en.wikipedia.org/wiki/JDBC
