@@ -2,10 +2,13 @@ Here we can brainstorm ideas on features for the application and how a user migh
 
 ### Features
 - Ability to save searches
+- Ability to remove saved searches
 - Show most recent searches
 - Have an SQL editor
 - Ability to have basic and advanced searches (filters)
+- SQL Query output window for query results
 - Syntax and spelling checker
+- SQL Code completion 
 - List/keep a record of previous actions such as add/remove and edits made 
 - Import/Export/Execute SQL Query files
 - Backup/Restore/Convert entire databases
@@ -15,12 +18,16 @@ Here we can brainstorm ideas on features for the application and how a user migh
 - A GUI that displays the database structure
 - Ability to sort the search results in ascending and descending order 
 - Prompt user with an "Are you sure you want to delete the selected item" message box when the user chooses to delete an item 
+- A "Users" feature. Save different user profiles within the application, keeping their preferred connections to different databases.
+- A "Diff" feature to show changes that will be made or that were made to a table
 
 ### Uses for the Application
 - Search the JDBC database
 - Add/Remove/Edit information in the database
 - Save, commit, and the ability to backtrack if not committed
 - Flag/warn for duplicate entries
+- Store and manage connections to different databases
+
 
 
 
