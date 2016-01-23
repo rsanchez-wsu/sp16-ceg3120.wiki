@@ -20,6 +20,8 @@ Here we can brainstorm ideas on features for the application and how a user migh
 - Prompt user with an "Are you sure you want to delete the selected item" message box when the user chooses to delete an item 
 - A "Users" feature. Save different user profiles within the application, keeping their preferred connections to different databases.
 - A "Diff" feature to show changes that will be made or that were made to a table
+- Preset/built in query functions based on what may be commonly searched for.
+- Data can be sorted based on the type of data present.(Numerical, alphabetical, most, least, etc.)
 
 ### Uses for the Application
 - Search the JDBC database
@@ -33,5 +35,7 @@ Here we can brainstorm ideas on features for the application and how a user migh
 
 ### Design
 - Create an ADA (Americans with disability ) compliant portal 
+- Ability to edit the View of the browser to show desirable data in the same window.
+
 
 
