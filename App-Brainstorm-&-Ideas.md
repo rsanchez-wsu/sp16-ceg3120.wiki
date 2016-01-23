@@ -11,6 +11,8 @@ Here we can brainstorm ideas on features for the application and how a user migh
 - User friendly connection window / wizard (initialize driver, login credentials, create connection)
 - Options to flag for things such as duplicate entries or missing info that is required
 - A display window to allow easy viewing of what users are searching/changing 
+- Ability to sort the search results in ascending and descending order 
+- prompt user with an "Are you sure you want to delete the selected item" message box when the user chooses to delete an item 
 
 ### Uses for the Application
 - search the JDBC database
@@ -18,5 +20,9 @@ Here we can brainstorm ideas on features for the application and how a user migh
 - Save, commit, and the ability to backtrack if not committed
 - Flag/warn for duplicate entries
 
+
+
 ### Design
+- Create an ADA (Americans with disability ) compliant portal 
+-
 
