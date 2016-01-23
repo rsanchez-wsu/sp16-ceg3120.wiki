@@ -28,3 +28,6 @@ As a user executing SQL queries there should be a live log window showing me the
 
 #### Ability to remove saved searches
 As a user, if I am able to save my searches, queries, and database connections, I want to be able to remove the saved items in case of mistakes or deprecation.
+
+####App assistance
+As a relatively new user of databases, it would be useful to have a tutorial on common SQL functionality and syntax, especially. It would have a list of useful commands, their uses with common mistakes, and a list of common tasks and possible approaches to solving them. Additionally, links to common help sites/forums would be helpful.
