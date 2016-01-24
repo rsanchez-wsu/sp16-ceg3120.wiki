@@ -26,6 +26,9 @@ As a user of the SQL query editor, I would like to be prompted with SQL completi
 #### SQL Query output window for query results
 As a user executing SQL queries there should be a live log window showing me the steps in my queries as they are executed, as well as displaying output from the database server.
 
+#### Advanced (filter) searches and search sort    
+As a user, I want to be able to use a filter, or filters, to search for certain types of searches containing specific criteria and to be able to sort those, and other,  searches in ascending or descending order to make locating the exact search I need easier.    
+
 #### Ability to remove saved searches
 As a user, if I am able to save my searches, queries, and database connections, I want to be able to remove the saved items in case of mistakes or deprecation.
 
