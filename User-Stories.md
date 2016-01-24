@@ -37,3 +37,6 @@ As a relatively new user of databases, it would be useful to have a tutorial on 
 
 #### New User Walkthrough
 As a first time user, I would like to have a walkthrough of the general layout of the GUI. It would also be helpful to highlight the various features available in the application.
+
+### Administration   
+As an administrator I want to be able to backup, restore, remove, create, delete entire tables, the ability to edit users and their permissions, and control user access with credentials. This would stop users from accidentally deleting a table since that would require special privileges.
