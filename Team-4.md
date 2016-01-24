@@ -9,3 +9,7 @@ Team 4's Members:
 3. Joseph Polen (josephpolen)
 
 4. Moriah Johnson (mjohnson6166)
+
+5. David Panson
+
+6. Elliot Denlinger
