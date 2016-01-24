@@ -14,7 +14,7 @@ JDBC: http://en.wikipedia.org/wiki/JDBC
 
 Notepad++: https://notepad-plus-plus.org/
 
-Codeblocks for c&C++ download instructions for windows.  
+Codeblocks for C & C++ download instructions for windows.  
       http://www.codeblocks.org/downloads/26  
       select the following link which includes the entire package.  
       codeblocks-13.12mingw-setup.exe 
