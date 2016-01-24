@@ -13,3 +13,11 @@ Getting started with Derby: https://db.apache.org/derby/docs/10.10/
 JDBC: http://en.wikipedia.org/wiki/JDBC
 
 Notepad++: https://notepad-plus-plus.org/
+
+Codeblocks download instructions for windows.  
+      http://www.codeblocks.org/downloads/26  
+      select the following link which includes the entire package.  
+      codeblocks-13.12mingw-setup.exe 
+      run the install with default settings.    
+      Youtube link on install codeblocks for c & C++   
+     https://www.youtube.com/watch?v=aS5_jrIbKmA    
