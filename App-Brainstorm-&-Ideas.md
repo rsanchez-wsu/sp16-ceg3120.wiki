@@ -24,6 +24,7 @@ Here we can brainstorm ideas on features for the application and how a user migh
 **Database Management**
 - Backup/Restore/Convert entire databases
 - Option to delete the entire database
+- Database triggers
 
 **History**
 - List/keep a record of previous actions such as add/remove and edits made
