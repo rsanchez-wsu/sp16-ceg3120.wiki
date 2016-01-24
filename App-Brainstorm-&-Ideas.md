@@ -22,6 +22,10 @@ Here we can brainstorm ideas on features for the application and how a user migh
 - A "Diff" feature to show changes that will be made or that were made to a table
 - Preset/built in query functions based on what may be commonly searched for.
 - Data can be sorted based on the type of data present.(Numerical, alphabetical, most, least, etc.)
+- SQL console 
+- Embedded scripting environment to interact with the application and the database (jython, jruby, luaj)    
+- Option to delete the entire database
+- Compare database back up files (diff and history)
 
 ### Uses for the Application
 - Search the JDBC database
