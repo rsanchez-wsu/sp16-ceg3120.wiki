@@ -34,3 +34,6 @@ As a user, if I am able to save my searches, queries, and database connections, 
 
 ####App assistance
 As a relatively new user of databases, it would be useful to have a tutorial on common SQL functionality and syntax, especially. It would have a list of useful commands, their uses with common mistakes, and a list of common tasks and possible approaches to solving them. Additionally, links to common help sites/forums would be helpful.
+
+#### New User Walkthrough
+As a first time user, I would like to have a walkthrough of the general layout of the GUI. It would also be helpful to highlight the various features available in the application.
