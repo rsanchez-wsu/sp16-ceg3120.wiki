@@ -45,6 +45,7 @@ Here we can brainstorm ideas on features for the application and how a user migh
 **Security**   
 - An option to give some users more or less permission than usual, controlled by a designated admin
 - Have user credentials to keep unwanted users out
+- Encrypt and store user credentials securely
 
 **Other**
 - Options to flag for things such as duplicate entries or missing info that is required
