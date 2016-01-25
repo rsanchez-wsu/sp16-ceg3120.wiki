@@ -42,7 +42,11 @@ As a first time user, I would like to have a walkthrough of the general layout o
 As an administrator I want to be able to backup, restore, remove, create, update, delete entire tables, the ability to edit users and their permissions, and control user access with credentials. This would stop users from accidentally deleting a table since that would require special privileges.
 In addition, I want to make database policies, communicates those policies to users, and enforces them.
 
+#### Custom Windows/Environment
+As a user of multiple text and programming environments, I believe that the addition of a highly customization work environment would be a welcome option for users of multiple professions and experience. It would be reminiscent of various programming environments in that one can have the option of having specific tool windows open on the same window and be able to position, re-size, add, and remove multiple windows to better personalize the environment. It should remember these settings for each individual user.
 
+#### Query List
+As a user new to SQL, I would like the option to have the more used and common query commands to be placed in some tool bar or drop down list  so that I do not need to take a tutorial to do a simple query search. However, for more advanced SQL users who may write more complex queries, they may have the option of saving their query to the list.
 
 ### Search Exportation
 As a user, I would like an easy way to gather my searches together and be able to export them as a .txt or other formats. This would make it easier for me to transport and share data from the searches as presentations or memos in a professional setting. 
