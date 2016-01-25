@@ -17,7 +17,7 @@ As a user I want to be able to graphically see the layout of the databases I am 
 	
 
 #### A "Users" feature. Save different user profiles within the application, storing their preferred connections to different databases.
-As a user I want to be able to have my preferences saved from my sessions. I should be able to load a profile that has my preferred connections and user history in it. This profile should be password protected.
+As a user I want to be able to have my preferences saved from my sessions. I should be able to load a profile that has my preferred connections and user history in it. This profile should be password protected. The user profile should include a level of access allowed.
 	
 
 #### SQL Code completion
