@@ -64,6 +64,6 @@ Here we can brainstorm ideas on features for the application and how a user migh
 ### Design
 - Create an ADA (Americans with disability ) compliant portal 
 - Ability to edit the View of the browser to show desirable data in the same window.
-
+- Platform-independent (Cross-platform)
 
 
