@@ -17,7 +17,7 @@ As a user I want to be able to graphically see the layout of the databases I am 
 	
 
 #### A "Users" feature. Save different user profiles within the application, storing their preferred connections to different databases.
-As a user I want to be able to have my preferences saved from my sessions. I should be able to load a profile that has my preferred connections and user history in it. This profile should be password protected. The user profile should include a level of access allowed.
+As a user I want to be able to have my preferences saved from my sessions. I should be able to load a profile that has my preferred connections and user history in it. This profile should be password protected. The user profile should include a set of permissions that the admins can alter, such as the ability to create, edit, or delete sections of the database.
 	
 
 #### SQL Code completion
@@ -40,7 +40,7 @@ As a first time user, I would like to have a walkthrough of the general layout o
 
 ### Administration   
 As an administrator I want to be able to backup, restore, remove, create, update, delete entire tables, the ability to edit users and their permissions, and control user access with credentials. This would stop users from accidentally deleting a table since that would require special privileges.
-In addition, I want to make database policies, communicates those policies to users, and enforces them.
+In addition, I want to make database policies, communicate those policies to users, and enforce them.
 
 #### Custom Windows/Environment
 As a user of multiple text and programming environments, I believe that the addition of a highly customization work environment would be a welcome option for users of multiple professions and experience. It would be reminiscent of various programming environments in that one can have the option of having specific tool windows open on the same window and be able to position, re-size, add, and remove multiple windows to better personalize the environment. It should remember these settings for each individual user.
