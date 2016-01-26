@@ -4,6 +4,7 @@
     * [[Eclipse Issues]]
   * [[Development Process]]
   * [[App Brainstorm & Ideas]]
+    * [[Project Name Ideas]]
   * [[User Stories]]
   * [[Important URL addresses]]
   * Teams
