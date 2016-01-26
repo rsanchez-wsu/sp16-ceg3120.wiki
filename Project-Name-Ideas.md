@@ -3,4 +3,5 @@ Here is a list of all the possible names for the Project. Please put an exclamat
 *Names*
 - Sequel Master!
 - CEGSQL!
-- SQL Worktools
+- SQL Worktools  
+- Just DoITS
