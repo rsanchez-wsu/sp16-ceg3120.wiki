@@ -40,7 +40,8 @@ As a first time user, I would like to have a walkthrough of the general layout o
 
 ### Administration   
 As an administrator I want to be able to backup, restore, remove, create, update, delete entire tables, the ability to edit users and their permissions, and control user access with credentials. This would stop users from accidentally deleting a table since that would require special privileges.
-In addition, I want to make database policies, communicate those policies to users, and enforce them.
+In addition, I want to make database policies, communicate those policies to users, and enforce them. 
+I would also as an administrator like to see an edit history of who made what changes to the different tables.
 
 #### Custom Windows/Environment
 As a user of multiple text and programming environments, I believe that the addition of a highly customization work environment would be a welcome option for users of multiple professions and experience. It would be reminiscent of various programming environments in that one can have the option of having specific tool windows open on the same window and be able to position, re-size, add, and remove multiple windows to better personalize the environment. It should remember these settings for each individual user.
