@@ -1,0 +1,1 @@
+As a user I want to be able to graphically see the layout of the databases I am connected to. I want to be able to click on a database and expand its contents in a tree structure to see its tables, and be able to select which table I want to look at the contents of.
