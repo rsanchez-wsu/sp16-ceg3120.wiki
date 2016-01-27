@@ -21,6 +21,7 @@
     * [[Search Exportation]]
     * [[SQL Code completion]]
     * [[SQL Query output]]
+    * [[Tip of a Day]]
   * Prospective Features
     * [[User Profile]]
     * [[Searches (Query)]]
