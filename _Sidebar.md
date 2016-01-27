@@ -19,6 +19,7 @@
     * [[Present user history view]]
     * [[Query List]]
     * [[Search Exportation]]
+    * [[security concern]]
     * [[SQL Code completion]]
     * [[SQL Query output]]
     * [[Tip of a Day]]
