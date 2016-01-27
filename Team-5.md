@@ -10,4 +10,4 @@
 
 5. Devesh Amin (Github Username: GQ722) (Slack Username: gq722)
 
-6. Andrew Stein (Github Username: gvillestein) (Slack Username: )
+6. Andrew Stein (Github Username: gvillestein) (Slack Username: gvillestein)
