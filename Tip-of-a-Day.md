@@ -1,0 +1,1 @@
+As a programmer I would like to implement a stratUp window that is going to have a useful tip. This will help new users to learn some useful features that may not be obvious inside of the application.
