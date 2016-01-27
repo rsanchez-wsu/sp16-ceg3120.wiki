@@ -1,0 +1,1 @@
+As a user, I would like an easy way to gather my searches together and be able to export them as a .txt or other formats. This would make it easier for me to transport and share data from the searches as presentations or memos in a professional setting. 
