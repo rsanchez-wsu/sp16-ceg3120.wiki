@@ -5,7 +5,7 @@
   * [[Development Process]]
   * [[App Brainstorm & Ideas]]
     * [[Project Name Ideas]]
-  * [[User Stories]]
+  * User Stories
     * [[A "Users" feature]]
     * [[A GUI that displays the database structure]]
     * [[Ability to remove saved searches]]
