@@ -10,3 +10,4 @@ Here is a list of all the possible names for the Project. Please put an exclamat
 - DDT (Don't Drop the Tables)
 - SQLizard
 - AngryRaiderSQL !
+- Query builder
