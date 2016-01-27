@@ -20,6 +20,7 @@
     * [[Search Exportation]]
     * [[SQL Code completion]]
     * [[SQL Query output]]
+    * [[Duplicate Entries or Missing Info]]
   * [[Important URL addresses]]
   * Teams
     * [[Team 1]]
