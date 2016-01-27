@@ -23,6 +23,7 @@
     * [[Duplicate Entries or Missing Info]]
   * Prospective Features
     * [[User Profile]]
+    * [[Searches (Query)]]
   * [[Important URL addresses]]
   * Teams
     * [[Team 1]]
