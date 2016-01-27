@@ -1,0 +1,1 @@
+As a user new to SQL, I would like the option to have the more used and common query commands to be placed in some tool bar or drop down list so that I do not need to take a tutorial to do a simple query search. However, for more advanced SQL users who may write more complex queries, they may have the option of saving their query to the list.
