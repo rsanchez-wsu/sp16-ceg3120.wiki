@@ -1,0 +1,1 @@
+As a user executing SQL queries there should be a live log window showing me the steps in my queries as they are executed, as well as displaying output from the database server. 
