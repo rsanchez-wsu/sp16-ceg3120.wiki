@@ -1,0 +1,5 @@
+### Options to flag for things such as duplicate entries or missing info that is required. 
+
+i.e. Within a setting of a graduate medical school office, each student will have to fill out an application form and pay $50. If they are accepted, they will have their own unique ID and all of their info extracted from this form and imported into the database. If by accident the student filled out the form twice (forgetting he/she already filled it out), and was charged $50 twice, then they would have two entries into the database. In this scenario, this feature would display an alert box telling you that there was a duplicate entry or duplicate IDs imported. You could then go back and refund that student their $50 for the second/duplicate payment, as well as remove or set the second submission to not be imported. 
+
+The same thing applies if when a student were filling out a certain form, they entered their own personal ID, but they had a typo in the ID. And when it is imported, if that ID doesn't match any ID in the system already, then it flags and alerts that there is no matching ID/student. 
