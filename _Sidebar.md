@@ -21,6 +21,8 @@
     * [[SQL Code completion]]
     * [[SQL Query output]]
     * [[Duplicate Entries or Missing Info]]
+  * Prospective Features
+    * [[User Profile]]
   * [[Important URL addresses]]
   * Teams
     * [[Team 1]]
