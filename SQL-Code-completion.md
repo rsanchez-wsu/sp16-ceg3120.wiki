@@ -1,0 +1,1 @@
+As a user of the SQL query editor, I would like to be prompted with SQL completion suggestions as I am writing new queries.
