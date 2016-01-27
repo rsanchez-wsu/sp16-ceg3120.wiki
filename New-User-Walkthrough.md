@@ -1,0 +1,1 @@
+As a first time user, I would like to have a walkthrough of the general layout of the GUI. It would also be helpful to highlight the various features available in the application.
