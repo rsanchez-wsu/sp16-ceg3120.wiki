@@ -1,0 +1,1 @@
+As a user, if I am able to save my searches, queries, and database connections, I want to be able to remove the saved items in case of mistakes or deprecation.
