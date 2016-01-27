@@ -1,0 +1,1 @@
+As a user, when I choose the history view, I want to be presented with a window that allows me to see my most recent connections and searches. It should show me which connections and searches I have currently saved for later use and allow me to click on a search in order to view it. 
