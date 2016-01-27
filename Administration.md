@@ -1,1 +1,3 @@
 As an administrator I want to be able to backup, restore, remove, create, update, delete entire tables, the ability to edit users and their permissions, and control user access with credentials. This would stop users from accidentally deleting a table since that would require special privileges. In addition, I want to make database policies, communicate those policies to users, and enforce them. I would also as an administrator like to see an edit history of who made what changes to the different tables.
+
+Since we are having an admin, that means we should have different types of accounts. That being said, we should have a guest account, normal account, admin, and maybe a super user.
