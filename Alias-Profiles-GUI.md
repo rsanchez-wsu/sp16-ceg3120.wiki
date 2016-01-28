@@ -1,4 +1,4 @@
-## Aliases/Profiles Diagrams...
+## Alias/Profile Diagrams
 ### From Team 5
 
 ![Overall SQL Client](http://i.imgur.com/zBrCPMz.png)
