@@ -24,6 +24,7 @@
     * [[SQL Query output]]
     * [[Tip of a Day]]
   * Prospective Features
+    * [[Aliases GUI]]
     * [[User Profile]]
     * [[Searches (Query)]]
   * [[Important URL addresses]]
