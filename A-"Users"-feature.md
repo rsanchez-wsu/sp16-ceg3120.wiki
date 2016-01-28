@@ -2,4 +2,4 @@ As a user I want to be able to have my preferences saved from my sessions. I sho
 
 
 Profiles should have types of accounts. The way I think about these accounts is like a big company. The admin is the CEO (if he/she know how to deal with databases) or the IT guy but the password can only entered by the CEO. The super users are the managers of the departments of the company so each manager has control over their department only. A user is going to have the normal job like a normal employee.
-<a href = "https://github.com/rsanchez-wsu/sp16-ceg3120/wiki/User-Profile">(Types of Accounts)</a>
+(<a href = "https://github.com/rsanchez-wsu/sp16-ceg3120/wiki/User-Profile">Types of Accounts</a>)
