@@ -1,1 +1,4 @@
 As a user I want to be able to have my preferences saved from my sessions. I should be able to load a profile that has my preferred connections and user history in it. This profile should be password protected. The user profile should include a set of permissions that the admins can alter, such as the ability to create, edit, or delete sections of the database.
+
+
+Profiles should have types of accounts. The way I think about these accounts is like a big company. The admin is the CEO (if he/she know how to deal with databases) or the IT guy but the password can only entered by the CEO. The suber users are the managers of the departments of the company so each manager has control over their department only. A user is going to have the normal job like a normal employee.
