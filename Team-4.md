@@ -12,4 +12,15 @@ Team 4's Members:
 
 5. David Panson
 
-6. Elliot Denlinger
+6. Elliott Denlinger
+
+
+# Milestone 1
+
+* Create basic database connection
+* Fill db with some test data
+* Print test data to console window to prove connection can perform reads
+* Error handling for the db connection
+
+
+
