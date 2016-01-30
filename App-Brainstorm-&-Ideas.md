@@ -36,9 +36,10 @@ Here we can brainstorm ideas on features for the application and how a user migh
 - User friendly connection window / wizard (initialize driver, login credentials, create connection)
 - A GUI that displays the database structure
 - A display window to allow easy viewing of what users are searching/changing 
+- Provide breadcrumb to let the users know where they are
 - Prompt user with an "Are you sure you want to delete the selected item" message box when the user chooses to delete an item 
 - Tabs to maintain multiple sets of searches simultaneously
-- Provide breadcrumbs to let the users know where they are.  
+
 
 **Configuration**
 - A "Users" feature. Save different user profiles within the application, keeping their preferred connections to different databases.
