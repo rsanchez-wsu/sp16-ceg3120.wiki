@@ -1,6 +1,7 @@
 The user would be able to see an audit trail of the database changes. This would include anytime something is added new, modified, or deleted. It would list the change that was made of the before and after, by who, and the date and time of that change. The audit trail could also have permissions to allow all users to see this, only super users, or admins, etc.
 
 Customer Data Example:
+
     Date & Time | Audit | User 
     ---| --- | ---
     01/30/2016 9:21 a.m. | Last name changed from Westown to Weston | Joe Green 
