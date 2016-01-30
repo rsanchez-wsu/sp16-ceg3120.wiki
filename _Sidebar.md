@@ -32,9 +32,8 @@
   * Teams
     * [[Team 1]]
     * [[Team 2]]  
-      *[[Milestone 1]]
+     * [[Milestone 1]]
     * [[Team 3]]
     * [[Team 4]]
     * [[Team 5]]
     * [[Team 6]]
-
