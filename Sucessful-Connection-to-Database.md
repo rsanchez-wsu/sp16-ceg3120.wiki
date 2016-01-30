@@ -1,0 +1,1 @@
+As a user, logging into the database and having a message appear saying log in successful or log in failed would be a nice feature. After successfully logging in, seeing what contents are in the database to display so that way the user knows what content he or she is working with. 
