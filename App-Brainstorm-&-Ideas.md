@@ -30,6 +30,7 @@ Here we can brainstorm ideas on features for the application and how a user migh
 - List/keep a record of previous actions such as add/remove and edits made
 - A "Diff" feature to show changes that will be made or that were made to a table 
 - Compare database back up files (diff and history)
+- Have an audit trail that tracks the changes and shows the before and after edit or deletion, by who (username), and the date and time this change was made.
 
 **Interface**
 - User friendly connection window / wizard (initialize driver, login credentials, create connection)
