@@ -14,6 +14,8 @@ JDBC: http://en.wikipedia.org/wiki/JDBC
 
 Notepad++: https://notepad-plus-plus.org/
 
+A handy website about XML: http://www.w3schools.com/xml/default.asp
+
 Codeblocks for C & C++ download instructions for windows.  
       * http://www.codeblocks.org/downloads/26  
       * Select the following link which includes the entire package: codeblocks-13.12mingw-setup.exe 
