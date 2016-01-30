@@ -10,6 +10,7 @@
     * [[A GUI that displays the database structure]]
     * [[Ability to remove saved searches]]
     * [[Administration]]
+    * [[Audit Trail]]
     * [[Advanced (filter) searches and search sort]]
     * [[App assistance]]
     * [[Backup/Restore/Convert entire databases]]
