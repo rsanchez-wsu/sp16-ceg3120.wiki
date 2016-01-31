@@ -1,0 +1,1 @@
+I want a collapsible window that I can use to view text files that I am using. I want it to have an edit text function, just in case I need to make a change quickly, but don't want to open another program. I want this text editor to be able to save the changes made to the file to the current location the file is saved or save the file to a new designated location. 
