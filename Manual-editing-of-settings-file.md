@@ -1,0 +1,1 @@
+As a power user, I want to be able to edit the settings file manually with any editor. This means I want to be able to enter my password in plain text and have it encrypted next time the settings file is read by the aplication.
