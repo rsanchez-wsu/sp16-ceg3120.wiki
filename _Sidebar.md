@@ -17,7 +17,7 @@
     * [[Built in sql Query Commands]]
     * [[Custom Windows/Environment]]
     * [[Duplicate Entries or Missing Info]]
-    * [Login and User Security]
+    * [[Login and User Security]]
     * [[New User Walkthrough]]
     * [[Present user history view]]
     * [[Query List]]
