@@ -1,0 +1,1 @@
+As a user executing SQL queries there should be a live log window that has built in function commands like in you select drop down menu the when selected while have pre made SQL commands that can/and able to change at will but gives a starting point along will saving some time programming. 
