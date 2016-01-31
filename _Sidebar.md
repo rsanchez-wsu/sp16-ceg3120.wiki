@@ -31,6 +31,7 @@
     * [[Aliases GUI]]
     * [[User Profile]]
     * [[Searches (Query)]]
+    * [[Statistics and graphs]]
   * [[Important URL addresses]]
   * Teams
     * [[Team 1]]
