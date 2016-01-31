@@ -3,4 +3,6 @@ Identify what happens when the user inputs:
     -valid username but invalid password.
     -invalid username and invalid password.
 
-
+1. Invalid username but valid password.  Prompt user to reenter username.  Provide a forgot username link where they will be redirected to a page where they can enter an e-mail so that the username on file can be e-mailed to the user.  If an invalid username is entered again prompt the user to either attempt to enter the username again or to enter an e-mail address where the username can be e-mailed to them.
+2. Valid username but invalid password.  Prompt user to reenter password. Provide a forgot password link where they will be redirected to a page where they can enter an e-mail or their username so that the password on file can be e-mailed to the user. If an invalid password is entered again prompt the user to either attempt to enter the password again or to enter an e-mail address or the their username where the password can be e-mailed to them.
+3. Invalid username and invalid password.  If neither the username or password is correct prompt user to reenter both the username and password.  Provide a link to a page where the user can submit either their username or e-mail address so that the username and password can be sent to the e-mail address on file for the user.  The user may continue to also try to reenter their username and password as well.
