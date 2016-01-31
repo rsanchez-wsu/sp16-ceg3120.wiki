@@ -1,0 +1,1 @@
+As a user, when I have ran a query and received results, I would like to be able to export that data to JSON. This feature would copy the selected rows excluding any BLOB data in a data table JSON formatted into the pasteboard.
