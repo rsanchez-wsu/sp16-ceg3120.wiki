@@ -1,4 +1,4 @@
-* Save searches to user profiles  
+* Save searches to dedicated search history files  
 * Sort searches  ([[Advanced (filter) searches and search sort]])  
    * By database 
    * By search date
