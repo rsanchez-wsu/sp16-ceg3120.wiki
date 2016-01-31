@@ -25,6 +25,7 @@
     * [[security concern]]
     * [[SQL Code completion]]
     * [[SQL Query output]]
+    * [[Text Editor]]
     * [[Tip of a Day]]
     * [[Export Results as JSON]]
   * Prospective Features
