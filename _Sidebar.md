@@ -24,6 +24,7 @@
     * [[SQL Code completion]]
     * [[SQL Query output]]
     * [[Tip of a Day]]
+    * [[Export Results as JSON]]
   * Prospective Features
     * [[Aliases GUI]]
     * [[User Profile]]
