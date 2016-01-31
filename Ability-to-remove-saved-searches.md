@@ -1,1 +1,3 @@
 As a user, if I am able to save my searches, queries, and database connections, I want to be able to remove the saved items in case of mistakes or deprecation.
+
+Saved items should be available to access in an easy way, such as a separate window. The ability to mark multiple items and then delete all of them at once. A delete all button would allow users to remove all items without having to take the time to delete all of them individually. If searches, queries, and database connections are all allowed to be saved, multiple tabs should be implemented in the window to keep the saved items more organized. 
