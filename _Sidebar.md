@@ -14,6 +14,7 @@
     * [[Advanced (filter) searches and search sort]]
     * [[App assistance]]
     * [[Backup/Restore/Convert entire databases]]
+    * [[Built in sql Query Commands]]
     * [[Custom Windows/Environment]]
     * [[Duplicate Entries or Missing Info]]
     * [[New User Walkthrough]]
