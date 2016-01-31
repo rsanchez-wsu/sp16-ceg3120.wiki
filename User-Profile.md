@@ -6,7 +6,8 @@ User Profile features
 * Department
 * Permissions (create, edit, delete)
 * Save preferred database connections
-* User history
+* User history of database connection  
+   *Search history will be its own page
 
 
 Type of accounts for profiles:
