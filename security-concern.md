@@ -1,2 +1,3 @@
 As a user I want to be able to have my preferences saved from my sessions. i would like a warning if there are more then three failed attempts to access my account. and prompt me to change password if i if it is unknown to user
 
+In addition, I would like to limit login attempts to secure user information and data. This function might include blocking attempt IP addresses and notifying the user through email to make an action quickly.
