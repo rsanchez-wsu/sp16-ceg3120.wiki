@@ -2,7 +2,7 @@
 * Sort searches  ([[Advanced (filter) searches and search sort]])  
    * By database 
    * By search date
-   * By column value
+   * By attribute value
    * In ascending order  
    * In descending order  
 * Remove searches from user profiles ([[Ability to remove saved searches]])
