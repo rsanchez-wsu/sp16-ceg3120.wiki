@@ -16,6 +16,10 @@ Project archive file: **20160201_example_xml_dom_eclipse.zip**
 
 To run the XML tree viewer, expand the **example_xml_dom** project tree node, then expand the **src** directory, followed by the _dom_ package.  You should see the `TreeViewer.java` source file.  Right-click on it and select "Run As->Java Application".  The application will launch momentarily.  Once the application has launched, select "File->Open" from the men.  Browse to location of your Eclipse project and select the `server.xml` file.  You should now see the application window fill with the parsed contents of the file.
 
+Project archive file: **20160201_example_xml_validation_eclipse.zip**
+
+To run the XML grid bag validator, expand the **example_xml_validation** project tree node, then expand the **src** directory, followed by the _read_ package.  You should see the `GridBagTest.java` source file (ignore the `GridBagPane.java` file for now as it doesn't have a main method and cannot be run as an application).  Right-click on it and select "Run As->Java Application".  The application will launch momentarily.  Once the application has launched, select one of the fontdialog XML files.  You should now see the application window fill with the GUI widgets specified in the selected XML file.
+
 ## Monday, January 25, JDBC:
 
 Project archive file: **20160131_example_jdbc_eclipse.zip**
