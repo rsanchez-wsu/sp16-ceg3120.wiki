@@ -3,6 +3,7 @@
   * [[Development Environment]]
     * [[Eclipse Issues]]
   * [[Development Process]]
+  * [[Sample Code Instructions]]
   * [[App Brainstorm & Ideas]]
     * [[Project Name Ideas]]
   * User Stories
