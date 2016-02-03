@@ -34,6 +34,10 @@
     * [[User Profile]]
     * [[Searches (Query)]]
     * [[Statistics and graphs]]
+  * Wireframes
+    * [[Splash Screen]]
+    * [[Start Page]]
+      * [[New Connection]]
   * [[Important URL addresses]]
   * Teams
     * [[Team 1]]
