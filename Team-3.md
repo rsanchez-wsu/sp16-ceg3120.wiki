@@ -36,3 +36,23 @@ patrick donavan (sonicprime)
 4. Work on login process first and will go from there
   1. Meet next week to discuss progress - date and time TBD
 
+
+
+
+**Milestone 1 Progress 02/03/2016**
+
+*What we did last week*
+1. We created a MySQL Database Server for testing
+2. We created a test database on the server
+3. We wrote a program that connects to a MySQL database and executes a SELECT ALL query
+4. We created an unstable branch for collaboration on works in progress
+
+*What were going to do this coming week*
+1. Complete creating a class that encapsulates the MySQL driver
+  a. This makes it easier for others to use the code in their branches
+2. Create more driver classes for database connections
+  a. MS SQL, Oracle, etc...
+3. Create a generic GUI for the connection
+
+
+
