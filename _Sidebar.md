@@ -38,6 +38,9 @@
     * [[Splash Screen]]
     * [[Start Page]]
       * [[New Connection]]
+      * [[Add Drivers]]
+      * [[Preferences]]
+      * [[Help]]
   * [[Important URL addresses]]
   * Teams
     * [[Team 1]]
