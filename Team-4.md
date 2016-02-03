@@ -22,5 +22,11 @@ Team 4's Members:
 * Print test data to console window to prove connection can perform reads
 * Error handling for the db connection
 
+# Milestone 2
+
+* Delete methods
+* Add/Delete new tables
+* Add functionality to SQL abilities 
+* Create general database connection
 
 
