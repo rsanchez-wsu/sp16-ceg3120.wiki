@@ -19,6 +19,7 @@
     * [[Custom Windows/Environment]]
     * [[Duplicate Entries or Missing Info]]
     * [[Login and User Security]]
+    * [[Menu/Options]]
     * [[New User Walkthrough]]
     * [[Present user history view]]
     * [[Query List]]
