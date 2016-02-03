@@ -1,0 +1,2 @@
+This is a sample view Preferences window. This section is made to provide a user with a flexibility to personalize the application. A user can change settings of the application in this tab. It is possible to choose a default connection, default view, default view, table views, and remember last queries.   
+![Preferences](http://i.imgur.com/ITog8Zr.png)
