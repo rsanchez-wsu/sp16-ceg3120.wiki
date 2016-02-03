@@ -6,7 +6,7 @@ Team 4's Members:
 
 2. Zach Wells (zw3lls17)
 
-3. Joseph Polen (josephpolen) Team Spokesman
+3. Joseph Polen (josephpolen) Team Leader
 
 4. Moriah Johnson (mjohnson6166)
 
