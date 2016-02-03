@@ -28,5 +28,8 @@ Team 4's Members:
 * Add/Delete new tables
 * Add functionality to SQL abilities 
 * Create general database connection
+* Add iteration to connection
+* Error handling for insert
+* Table error handling
 
 
