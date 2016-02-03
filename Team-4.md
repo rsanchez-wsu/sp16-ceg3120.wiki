@@ -31,5 +31,6 @@ Team 4's Members:
 * Add iteration to connection
 * Error handling for insert
 * Table error handling
+* Add Test table to project files
 
 
