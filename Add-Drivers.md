@@ -1,0 +1,2 @@
+This is a sample view of a Add Drivers window. Add Drivers allows a user to add multiple drivers by entering Driver Class Name, Driver Name, and URL Template. Also it is possible to see all drivers that were added before. Add Drivers allows to sort a list of available drivers. It is possible to sort by Driver Class Name, Driver Name, and URL Template.
+![AddDrivers](http://i.imgur.com/T3B4zaG.png)
