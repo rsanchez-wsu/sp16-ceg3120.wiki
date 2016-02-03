@@ -31,6 +31,7 @@
     * [[Export Results as JSON]]
   * Prospective Features
     * [[Aliases GUI]]
+    * [[Menu and Options]]
     * [[User Profile]]
     * [[Searches (Query)]]
     * [[Statistics and graphs]]
