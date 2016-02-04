@@ -55,8 +55,7 @@
   * Teams
     * [[Team 1]]
      * [[Team 1 Milestone 1 Summary]]
-    * [[Team 2]]  
-     * [[Milestone 1]]
+    * [[Team 2]]
     * [[Team 3]]
     * [[Team 4]]
     * [[Team 5]]
