@@ -25,10 +25,10 @@ We will use [Moqups](https://moqups.com/) to design the application wireframes, 
 Our goal for milestone 2 is to complete the splash screen and start pages. This includes code and plugins for functionality. We on further coordination with the other teams for any pages they might see as priority for their development as well. Below are the completed mock ups of the two pages we plan to complete in this milestone, also view able from the TOC. 
 
 Mock ups of pages to be completed:
-![Splash screen](https://github.com/rsanchez-wsu/sp16-ceg3120/wiki/Splash-Screen)
-![Start page](https://github.com/rsanchez-wsu/sp16-ceg3120/wiki/Start-Page)
+[Splash screen](https://github.com/rsanchez-wsu/sp16-ceg3120/wiki/Splash-Screen)
+[Start page](https://github.com/rsanchez-wsu/sp16-ceg3120/wiki/Start-Page)
 
 Issues tied to this milestone:
-![Issue #21](https://github.com/rsanchez-wsu/sp16-ceg3120/issues/21)
-![Issue #22](https://github.com/rsanchez-wsu/sp16-ceg3120/issues/22)
+[Issue #21](https://github.com/rsanchez-wsu/sp16-ceg3120/issues/21)
+[Issue #22](https://github.com/rsanchez-wsu/sp16-ceg3120/issues/22)
 
