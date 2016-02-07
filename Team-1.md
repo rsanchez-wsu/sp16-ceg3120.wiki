@@ -4,3 +4,19 @@ Matt Schroeder (bromveld) [Team Lead]
 Mike Spehar (mspehar)  
 Joshua Stevenson (joshuastevenson)  
 Tyron Van Spall (tyronv)  
+
+
+# Milestone 1
+
+* Create preferences (settings) format
+* Create XML page to keep data
+* Create DTD page to validate settings data
+* Create User Settings Page using swing
+* Read data from XML into page
+
+
+# Milestone 2
+
+* Reconfigure Global Build Tools to a consistent format
+* Continue integrating XML, DTD, and User Settings Page
+* Write data out to XML page
