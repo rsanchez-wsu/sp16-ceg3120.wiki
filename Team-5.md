@@ -11,3 +11,24 @@
 5. Devesh Amin (Github Username: GQ722) (Slack Username: gq722)
 
 6. Andrew Stein (Github Username: gvillestein) (Slack Username: gvillestein)
+
+# T5-M1
+Team5's first milestone was to implement a GUI that can be used to connect to the database based on the information provided.
+GUI includes the following:
+Name of Alias:
+Database URL:
+Username:
+Password:
+Driver:
+Two checkboxes and two buttons.
+
+# T5-M2
+Merge code with other group/groups.
+Edit and fix code to work better for future uses.
+Do something with the else within the section of code that saves the password / else should probably be what to do if the user decides not to save the password.
+Create login button that connects to database
+Create other useful functions and methods that can be helpful when connecting to the database, such as filling in the saved information, possibly separating the login window and the create new alias window.
+# T5-M3
+Change GUI to allow auto loading alias data into the text fields.
+Create methods and functions that load the data from the file into the text fields
+Create methods and functions that find the stored alias's data fill the alias names into a drop down menu
