@@ -69,9 +69,9 @@ patrick donavan (sonicprime)
 ## Milestone 3
 
 **Goals**
-- Integrate the already created Gui into team 2's GUI.
-- add page that prints out a basic select statment.
-- work on documentation for aplication.
+- Integrate the already created GUI into team 2's GUI.
+- add page that prints out a basic select statement.
+- work on documentation for application.
 - Be able to do basic statements (insert, select, delete).
 
 
