@@ -54,5 +54,24 @@ patrick donavan (sonicprime)
 -- MS SQL, Oracle, etc...
 - Create a generic GUI for the connection
 
+## Milestone 2 
+
+**Goals**
+- Integrate the alias GUI from team 5 into our connector.
+- Create more database connctors e.g. postgre, microsoft, oracle.
+- Improve exsiting connectors.
+
+*Milestone 2 Progress 02/03/2016*
+- Implement the GUI (Not fully done)
+- Added a postgre connector 
+- Improved the MySQL code
+
+## Milestone 3
+
+**Goals**
+- Integrate the already created Gui into team 2's GUI.
+- add page that prints out a basic select statment.
+- work on documentation for aplication.
+- Be able to do basic statements (insert, select, delete).
 
 
