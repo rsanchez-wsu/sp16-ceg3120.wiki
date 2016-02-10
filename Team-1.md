@@ -19,4 +19,12 @@ Tyron Van Spall (tyronv)
 
 * Reconfigure Global Build Tools to a consistent format
 * Continue integrating XML, DTD, and User Settings Page
-* Write data out to XML page
+* Write data out to XML page  
+
+
+# Milestone 3  
+
+* Integrate pieces of code(DTD, XML, swing page)
+* Refactoring & restructuring
+* Pass code to Teams patching together layout of App
+* Research issues that were blatantly commented out to get the build to run and fix them correctly.
