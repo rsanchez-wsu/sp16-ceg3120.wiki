@@ -33,4 +33,13 @@ Team 4's Members:
 * Table error handling
 * Add Test table to project files
 
+# Milestone 3
+
+* Add/Delete new tables
+* Add more SQL funtionality 
+* Create general database connection
+* Add iteration to connection
+* Error handling for insert
+* Table error handling
+* Add Test table to project files
 
