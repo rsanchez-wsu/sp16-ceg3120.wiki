@@ -13,5 +13,5 @@ Team 4's Members:
 
 ### Milestone 2
 
-Fix Jenkins build from Milestone 1
-Add a dropdown for various connections
+* Fix Jenkins build from Milestone 1
+* Add a dropdown for various connections
