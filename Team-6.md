@@ -13,5 +13,11 @@ Team 4's Members:
 
 ### Milestone 2
 
+* Basic Derby Connection
+
+### Milestone 3
+
 * Fix Jenkins build from Milestone 1
-* Add a dropdown for various connections
+* View Database
+* Set up simple Select Statements 
+
