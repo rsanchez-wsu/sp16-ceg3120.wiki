@@ -11,7 +11,7 @@ Team 4's Members:
 5. En Yi (Annie) Wu (Anniewu0813)
 
 
-Milestone 2
+### Milestone 2
 
 Fix Jenkins build from Milestone 1
 Add a dropdown for various connections
