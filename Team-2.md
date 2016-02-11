@@ -32,3 +32,12 @@ Issues tied to this milestone:
 [Issue #21](https://github.com/rsanchez-wsu/sp16-ceg3120/issues/21)
 [Issue #22](https://github.com/rsanchez-wsu/sp16-ceg3120/issues/22)
 
+***
+
+# Milestone 3
+
+Milestone 3 is going to involve a change in focus for our team effort. It will carry over the development of the start screen as started from Milestone 2 and all developers will work separate parts of the GUI, seen below:
+
+[Start page](https://github.com/rsanchez-wsu/sp16-ceg3120/wiki/Start-Page)
+
+Once we fully establish a GUI that comprises all of the elements in the swing library that we find useful, we can then use that experience and knowledge to further develop other pages in less time and more efficiently.
