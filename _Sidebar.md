@@ -30,6 +30,7 @@
     * [[Text Editor]]
     * [[Tip of a Day]]
     * [[Export Results as JSON]]
+    * [[XML DTD]]
   * Prospective Features
     * [[Aliases GUI]]
     * [[Menu and Options]]
