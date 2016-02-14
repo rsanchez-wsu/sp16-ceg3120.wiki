@@ -1,0 +1,11 @@
+This page is dedicated to individuals who have made significant contributions to the IT industry who are not as well known to the general population.  
+      
+Steve Wozniack: Inventor and computer programmer Developer Apple 1
+                 https://en.wikipedia.org/wiki/Steve_Wozniak  
+   
+Adobe Systems:  Founder John Warnock and Charles Geschke 
+            https://en.wikipedia.org/wiki/Adobe_Systems  
+     
+Sandy Lerner : Co-founder Cisco Systems credited with designing the first router along with husband Bosack 
+              https://en.wikipedia.org/wiki/Sandy_Lerner    
+       
