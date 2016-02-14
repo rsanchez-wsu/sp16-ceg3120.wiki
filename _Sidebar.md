@@ -1,6 +1,7 @@
 # Table of Contents
   * [[Home]]
   * [[Development Environment]]
+    * [[CLI Ant]]
     * [[Eclipse Issues]]
   * [[Development Process]]
   * [[Sample Code Instructions]]
