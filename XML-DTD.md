@@ -1,0 +1,1 @@
+The purpose of a DTD is to define the legal building blocks of an XML document. It defines the document structure with a list of legal elements.
