@@ -32,10 +32,16 @@ Create other useful functions and methods that can be helpful when connecting to
 Change GUI to allow auto loading alias data into the text fields.
 Create methods and functions that load the data from the file into the text fields
 Create methods and functions that find the stored alias's data fill the alias names into a drop down menu
+
 # T5-M4
-Get overall SQL client GUI from another team, or create one ourselves
-Start on Menus and Toolbar GUI implementation
+Get overall SQL client GUI from another team, or create one ourselves.
+
+Start on Menus and Toolbar GUI implementation.
+
 Create 'File' toolbar / options. (Open file, save file, print file)
+
 Create 'Connections' toolbar / options. (New connection, new alias, disconnect from database, disconnect from all, new driver)
+
+If time permits, continue on to more menus / options.
 
 https://github.com/rsanchez-wsu/sp16-ceg3120/wiki/Menu-and-Options
