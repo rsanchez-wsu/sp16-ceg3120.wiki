@@ -56,7 +56,7 @@
       * [[Help]]  
   * [[Important URL addresses]]
   * Help Topics
-    * [[Help Connect to Database]]
+    * [[Connect to Database]]
   * Teams
     * [[Team 1]]
     * [[Team 2]]
