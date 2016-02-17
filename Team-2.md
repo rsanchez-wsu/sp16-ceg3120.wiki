@@ -41,3 +41,11 @@ Milestone 3 is going to involve a change in focus for our team effort. It will c
 [Start page](https://github.com/rsanchez-wsu/sp16-ceg3120/wiki/Start-Page)
 
 Once we fully establish a GUI that comprises all of the elements in the swing library that we find useful, we can then use that experience and knowledge to further develop other pages in less time and more efficiently.
+
+Further documentation, wire-framing and design are being considered, and the "Learn and discover, MySqlizard and Whats new" tabs will be added, and beginnings of functionality and look will be added. This work will be furthered and hopefully completed for Milestone 4.
+
+***
+
+# Milestone 4
+
+In this milestone, the "Learn and discover, MySqlizard and Whats new" will be completed, including aesthetics. The "New Connection" tab will begin development and minor functional adjustments to the 4 top drop downs will be added (file, edit, window, etc). We expect that there will be merging during this milestone with other groups that already have a significant portion of the UI for different aspects completed, so work in regards to holding that up and blending everything together is also expected.
