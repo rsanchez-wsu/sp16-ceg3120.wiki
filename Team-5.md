@@ -42,6 +42,6 @@ Create 'File' toolbar / options. (Open file, save file, print file)
 
 Create 'Connections' toolbar / options. (New connection, new alias, disconnect from database, disconnect from all, new driver)
 
-If time permits, continue on to more menus / options.
+Create 'SQL toolbar / options. (Execute all code, execute highlighted code, format code, etc.)
 
 https://github.com/rsanchez-wsu/sp16-ceg3120/wiki/Menu-and-Options
