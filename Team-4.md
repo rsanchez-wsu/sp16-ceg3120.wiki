@@ -26,7 +26,7 @@ Team 4's Members:
 
 * Delete methods
 * Add/Delete new tables
-* Add more SQL funtionality 
+* Add more SQL functionality 
 * Create general database connection
 * Add iteration to connection
 * Error handling for insert
@@ -36,10 +36,21 @@ Team 4's Members:
 # Milestone 3
 
 * Add/Delete new tables
-* Add more SQL funtionality 
+* Add more SQL functionality 
 * Create general database connection
 * Add iteration to connection
 * Error handling for insert
 * Table error handling
 * Add Test table to project files
+
+# Milestone 4
+
+* Need to improve program control flow/ add iteration
+* Create general connection for any database
+* error handling and redirection
+* Looking into integration with another GUI
+* Check for duplicate IDs
+* Search function
+* Edit table entries
+* Work on team communication
 
