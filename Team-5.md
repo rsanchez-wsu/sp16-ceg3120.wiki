@@ -44,4 +44,6 @@ Create 'Connections' toolbar / options. (New connection, new alias, disconnect f
 
 Create 'SQL toolbar / options. (Execute all code, execute highlighted code, format code, etc.)
 
-https://github.com/rsanchez-wsu/sp16-ceg3120/wiki/Menu-and-Options
+Create 'Searching' toolbar / options. (Top, bottom, go to line, find, replace)
+
+Wiki here: https://github.com/rsanchez-wsu/sp16-ceg3120/wiki/Menu-and-Options
