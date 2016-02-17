@@ -27,4 +27,11 @@ Tyron Van Spall (tyronv)
 * Integrate pieces of code(DTD, XML, swing page)
 * Refactoring & restructuring
 * Pass code to Teams patching together layout of App
-* Research issues that were blatantly commented out to get the build to run and fix them correctly.
+* Research issues that were blatantly commented out to get the build to run and fix them correctly.  
+
+
+# Milestone 4  
+
+* Continue to integrate pieces of code(DTD, XML, swing page)  
+* Pass code to Teams patching together layout of App
+* Start layout for Searches\Search History page
