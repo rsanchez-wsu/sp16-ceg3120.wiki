@@ -33,5 +33,6 @@ Tyron Van Spall (tyronv)
 # Milestone 4  
 
 * Continue to integrate pieces of code(DTD, XML, swing page)  
+     * The user preferences page should populate from the XML data and when changes are saved should write back
 * Pass code to Teams patching together layout of App
 * Start layout for Searches\Search History page
