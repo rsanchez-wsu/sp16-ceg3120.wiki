@@ -21,3 +21,14 @@ Team 4's Members:
 * View Database
 * Set up simple Select Statements 
 
+### Milestone 4
+* Continue working Connection Class
+      * Needs to have a "lasting connection"
+      * Needs to be connecting through Main 
+* Continue Team 2's mockup of a database view
+      * Get tabs working with a database
+      * Populate a database
+* Merge successfully with Team-6-Carl-Annie's branch from Team-6 branch
+* Implement a working User name and Password for logging in
+* Create a embedded derby database (generic) to use as a testing source 
+
