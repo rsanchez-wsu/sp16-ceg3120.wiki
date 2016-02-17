@@ -48,7 +48,6 @@ Team 4's Members:
 * Need to improve program control flow/ add iteration
 * Create general connection for any database
 * error handling and redirection
-* Looking into integration with another GUI
 * Check for duplicate IDs
 * Search function
 * Edit table entries
