@@ -27,3 +27,5 @@
 * Go To Line (go to line number in editor window / code)
 * Find (search through your editor window/code to find something)
 * Replace (search through your editor window/code to find and replace something)
+
+Example: ![Menu and Options Example](https://i.gyazo.com/1b0b846d3abd6c1c6694b668aa07bd34.png)
