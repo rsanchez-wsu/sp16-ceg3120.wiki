@@ -55,7 +55,7 @@
       * [[Preferences]]  
       * [[Help]]  
   * [[Important URL addresses]]
-  * Help Topics
+  * Help Topics [[Help Topics]]
     * [[Connect to Database]]
   * Teams
     * [[Team 1]]
