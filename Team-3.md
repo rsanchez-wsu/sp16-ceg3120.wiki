@@ -77,12 +77,12 @@ patrick donavan (sonicprime)
 ## Milestone 4 Proposal
 **Goals**  
 - Merge with main GUI  
-To do this we need to merge master into team-3 and team-5 into team-3-team-5 - This will mean conflicts to fix
+     - To do this we need to merge master into team-3 and team-5 into team-3-team-5 - This will mean conflicts to fix
 - Finish the database connectors  
-Need to test the MySQL code  
-Will need to make a gui to do this (query builder)  
-Add the ability to send statements to Derby and Postgre  
-Need to finish the derby database connector  
+     - Need to test the MySQL code  
+     - Will need to make a gui to do this (query builder)  
+     - Add the ability to send statements to Derby and Postgre  
+     - Need to finish the derby database connector  
 - Make a query builder    
-Will need to get the database connectors done  
+     - Will need to get the database connectors done  
 - Do more documentation
