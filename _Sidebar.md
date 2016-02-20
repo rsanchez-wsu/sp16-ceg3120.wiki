@@ -26,6 +26,7 @@
     * [[Query List]]
     * [[Search Exportation]]
     * [[security concern]]
+    * [[Settings Reader]]
     * [[SQL Code completion]]
     * [[SQL Query output]]
     * [[Text Editor]]
