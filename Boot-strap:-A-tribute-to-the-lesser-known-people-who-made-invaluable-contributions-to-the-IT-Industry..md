@@ -7,5 +7,8 @@ Adobe Systems:  Founder John Warnock and Charles Geschke
             https://en.wikipedia.org/wiki/Adobe_Systems  
      
 Sandy Lerner : Co-founder Cisco Systems credited with designing the first router along with husband Bosack 
-              https://en.wikipedia.org/wiki/Sandy_Lerner    
+              https://en.wikipedia.org/wiki/Sandy_Lerner 
+   
+Ubuntu OS:  Mark Shuttleworth owner of Canonica ltd the company that developed Ubuntu 
+            https://en.wikipedia.org/wiki/Mark_Shuttleworth
        
