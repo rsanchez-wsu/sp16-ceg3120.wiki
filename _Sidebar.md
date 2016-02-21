@@ -4,6 +4,7 @@
     * [[CLI Ant]]
     * [[Eclipse Issues]]
   * [[Development Process]]
+    * [[Style Guide]]
   * [[Sample Code Instructions]]
   * [[App Brainstorm & Ideas]]
     * [[Project Name Ideas]]
