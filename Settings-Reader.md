@@ -1,0 +1,1 @@
+This Java code reads the XML settings and displays the settings to the GUI
