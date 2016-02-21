@@ -87,6 +87,6 @@ patrick donavan (sonicprime)
      - Will need to get the database connectors done  
 - Do more documentation
 
-Query Builder Layout for Milestone 4
+**Query Builder Layout for Milestone 4**   
 We will create a very basic GUI to run SQL statements in. Eventually this will be more advanced but for the basic layout I have posted an example below.
 ![querybuilderbasic](http://i.imgur.com/JFChPBQ.png?1)
