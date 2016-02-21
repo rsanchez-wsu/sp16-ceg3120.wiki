@@ -12,3 +12,5 @@ Sandy Lerner : Co-founder Cisco Systems credited with designing the first router
 Ubuntu OS:  Mark Shuttleworth owner of Canonica ltd the company that developed Ubuntu 
             https://en.wikipedia.org/wiki/Mark_Shuttleworth
        
+Oracle Corporation : Co-founder’s Larry Ellison. 
+            https://en.wikipedia.org/wiki/Larry_Ellison
