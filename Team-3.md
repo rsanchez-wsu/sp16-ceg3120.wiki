@@ -90,3 +90,15 @@ patrick donavan (sonicprime)
 **Query Builder Layout for Milestone 4**   
 We will create a very basic GUI to run SQL statements in. Eventually this will be more advanced but for the basic layout I have posted an example below.
 ![querybuilderbasic](http://i.imgur.com/JFChPBQ.png?1)
+
+
+## Milestone 5 Proposal
+
+**Goals**
+
+- Keep working on Query Builder
+- Figure out a way to have text fields for input and output
+- Error Checking
+- Merge new GUI code into Dev Branch
+- Test different ways to return ResultSet data to test fields
+
