@@ -53,3 +53,10 @@ Team 4's Members:
 * Edit table entries
 * Work on team communication
 
+# Milestone 5
+* Create general connection for any database
+* Check for duplicate IDs
+* Continue Search Function
+* Sort Function
+* Continue error handling and redirection
+
