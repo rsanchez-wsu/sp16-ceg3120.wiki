@@ -47,3 +47,12 @@ Create 'SQL toolbar / options. (Execute all code, execute highlighted code, form
 Create 'Searching' toolbar / options. (Top, bottom, go to line, find, replace)
 
 Wiki here: https://github.com/rsanchez-wsu/sp16-ceg3120/wiki/Menu-and-Options
+
+# T5-M5
+Clean up existing code
+Merge branches with team 2
+Commit to Main Branch
+Add Help menu tutorial on how to connect to the database
+
+-Line separator for XML
+-Change buttons for password save to - save password - do not save password - cancel
