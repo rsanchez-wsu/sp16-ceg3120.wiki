@@ -36,3 +36,4 @@ Tyron Van Spall (tyronv)
      * The user preferences page should populate from the XML data and when changes are saved should write back
 * Pass code to Teams patching together layout of App
 * Start layout for Searches\Search History page
+* Worked on preference tab close button d02b151 
