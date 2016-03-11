@@ -37,3 +37,17 @@ Tyron Van Spall (tyronv)
 * Pass code to Teams patching together layout of App
 * Start layout for Searches\Search History page
 * Worked on preference tab cancel button d1dd087 & e204e95
+
+
+# Milestone 5
+
+* Continue to integrate pieces of code(DTD, XML, swing page)  
+     * The user preferences page should populate from the XML data and when changes are saved should write back to the XML
+     * The cancel button should close the Preferences tab without saving any changes
+     * Only one preferences tab should be open at a time
+* Layout for searches\Search History page
+     * Must create XML and DTD validation to save search data
+     * build page and populate from XML
+* Merge Main Gui
+     * Main Gui should run from MainApp class  
+     * All teams should be using base code (perhaps new master as base)
