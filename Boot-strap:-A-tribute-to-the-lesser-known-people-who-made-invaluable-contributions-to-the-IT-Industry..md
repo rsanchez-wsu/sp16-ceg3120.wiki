@@ -14,3 +14,6 @@ Ubuntu OS:  Mark Shuttleworth owner of Canonica ltd the company that developed U
        
 Oracle Corporation : Co-founder’s Larry Ellison. 
             https://en.wikipedia.org/wiki/Larry_Ellison
+
+Raymond Samuel Tomlinson (April 23, 1941 – March 5, 2016) - implemented the first email program.
+            https://en.wikipedia.org/wiki/Ray_Tomlinson 
