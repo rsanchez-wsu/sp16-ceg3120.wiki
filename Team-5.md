@@ -8,7 +8,7 @@
 
 4. Josh Corbin (Github Username: Joshc5) (Slack Username: joshcorbin) 
 
-5. Devesh Amin (Github Username: GQ722) (Slack Username: gq722)
+5. Devesh Patel (Github Username: GQ722) (Slack Username: gq722)
 
 6. Andrew Stein (Github Username: gvillestein) (Slack Username: gvillestein)
 
