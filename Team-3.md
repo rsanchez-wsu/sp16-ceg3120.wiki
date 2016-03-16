@@ -102,7 +102,7 @@ We will create a very basic GUI to run SQL statements in. Eventually this will b
 - Merge new GUI code into Dev Branch
 - Test different ways to return ResultSet data to test fields
 
-## Milestone 5 Proposal
+## Milestone 6 Proposal
 
 **Goals**
 
