@@ -63,7 +63,7 @@ Add Help menu tutorial on how to connect to the database
 -Change buttons for password save to - save password - do not save password - cancel
 
 # T5-M6
-Merge branches team 2
+Merge branches with Team 2
 
 Merge with team that has implemented code window
 
