@@ -102,3 +102,10 @@ We will create a very basic GUI to run SQL statements in. Eventually this will b
 - Merge new GUI code into Dev Branch
 - Test different ways to return ResultSet data to test fields
 
+## Milestone 5 Proposal
+
+**Goals**
+
+- Still working on the Query Builder
+- Way more error checking
+- Fully implement how ResultSet returns (probable do this with arraylists)
