@@ -61,3 +61,14 @@ Add Help menu tutorial on how to connect to the database
 -Line separator for XML
 
 -Change buttons for password save to - save password - do not save password - cancel
+
+# T5-M6
+Merge branches team 2
+
+Merge with team that has implemented code window
+
+Add Help menu tutorial on how to connect to database
+
+Add icons for rest of drop-down menu options
+
+Implement/complete full functionality for our menu options
