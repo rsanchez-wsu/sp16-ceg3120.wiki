@@ -107,5 +107,5 @@ We will create a very basic GUI to run SQL statements in. Eventually this will b
 **Goals**
 
 - Still working on the Query Builder
-- Way more error checking
+- Way more exception checking
 - Fully implement how ResultSet returns (probable do this with arraylists)
