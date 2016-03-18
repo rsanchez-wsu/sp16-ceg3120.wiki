@@ -49,4 +49,16 @@ Tyron Van Spall (tyronv)
      * build page and populate from XML
 * Merge Main Gui
      * Main Gui should run from MainApp class  
-     * All teams should be using base code (perhaps new master as base)
+     * All teams should be using base code (perhaps new master as base)  
+
+
+# Milestone 6
+
+* Continue to integrate pieces of code(DTD, XML, swing page)  
+     * The user preferences page should write back to the XML when changes are saved with the save button
+     * The cancel button should close the Preferences tab without saving any changes  
+* Layout for searches\Search History page
+     * finish build page and populate from XML
+* Merge Main Gui
+     * Main Gui should run from MainApp class  
+     * Starting putting together various GUIs from the teams and be able to access their tabs
