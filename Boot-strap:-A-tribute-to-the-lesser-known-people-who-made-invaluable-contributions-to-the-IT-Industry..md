@@ -19,7 +19,6 @@ Raymond Samuel Tomlinson (April 23, 1941 – March 5, 2016) - implemented the fi
             https://en.wikipedia.org/wiki/Ray_Tomlinson 
 
 Robert Noyce and Gordon Moore (Moore’s law) founders of Intel corporation. 
-           https://en.wikipedia.org/wiki/Robert_Noyce 
-                https://en.wikipedia.org/wiki/Gordon_Moore 
+           https://en.wikipedia.org/wiki/Robert_Noyce  https://en.wikipedia.org/wiki/Gordon_Moore 
 
 
