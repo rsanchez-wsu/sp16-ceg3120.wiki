@@ -109,3 +109,11 @@ We will create a very basic GUI to run SQL statements in. Eventually this will b
 - Still working on the Query Builder
 - Way more exception checking
 - Fully implement how ResultSet returns (probable do this with arraylists)
+
+## Milestone 7 Proposal
+
+**Goals**
+
+- Implement Query Builder gui builder
+- More exception checking
+- Change ResultSet returns to return Jtables
