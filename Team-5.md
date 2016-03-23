@@ -72,3 +72,13 @@ Add Help menu tutorial on how to connect to database
 Add icons for rest of drop-down menu options
 
 Implement/complete full functionality for our menu options
+
+# T5-M7
+Fix/complete the find/replace functionality
+
+Fix/complete the open/save functionality
+
+Make Connection Tutorial window fancy 
+
+Either help Team 3 with Query Builder OR merge with them as they have it already printing to console
+
