@@ -61,4 +61,16 @@ Tyron Van Spall (tyronv)
      * finish build page and populate from XML
 * Merge Main Gui
      * Main Gui should run from MainApp class  
-     * Starting putting together various GUIs from the teams and be able to access their tabs
+     * Starting putting together various GUIs from the teams and be able to access their tabs  
+
+
+# Milestone 7
+
+ * Merge Master into our branch and merge back.
+     * Merge Master into our branch and resolve any conflicts
+          * Including adding to index, which is a thing
+     * Merge back into Master so that other branches may use it for their branch  
+ * Add pseudo button next to label on tab for users to close tabs with
+ * Initiate Queries integration  
+     * Find how other teams will be storing the queries
+     * Use their method to display queries in the Queries history panel
