@@ -32,7 +32,8 @@ Team 4's Members:
 * Implement a working UserName and Password for logging in
 * Create an embedded derby database (generic) to use as a testing source 
 
-### Milestone 6Connect with Team-4
+### Milestone 6
+* Connect with Team-4
 * Display a database
 * Finish left panel of Connection tab
 * Comment code
