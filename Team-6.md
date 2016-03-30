@@ -29,6 +29,12 @@ Team 4's Members:
       * Get tabs working with a database
       * Populate a database
 * Merge successfully with Team-6-Carl-Annie's branch from Team-6 branch
-* Implement a working User name and Password for logging in
-* Create a embedded derby database (generic) to use as a testing source 
+* Implement a working UserName and Password for logging in
+* Create an embedded derby database (generic) to use as a testing source 
 
+### Milestone 6Connect with Team-4
+* Display a database
+* Finish left panel of Connection tab
+* Comment code
+* Create a button which we can click to close connection and the window.
+* Continue working Connection Class
