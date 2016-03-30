@@ -117,3 +117,12 @@ We will create a very basic GUI to run SQL statements in. Eventually this will b
 - Implement Query Builder gui builder
 - More exception checking
 - Change ResultSet returns to return Jtables
+
+## Milestone 8 Proposal
+
+**Goals**
+
+- We have the basic GUI, need to tidy up
+- Continue exception checking
+- Standardize the 3 different driver classes
+- Commit to master
