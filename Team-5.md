@@ -82,3 +82,13 @@ Make Connection Tutorial window fancy
 
 Either help Team 3 with Query Builder OR merge with them as they have it already printing to console
 
+# T5-M8
+Merge with team 3
+
+Merging master to team 5 and fixing the conflicts
+
+Merge back to master
+
+Implement and complete the remaining toolbar options
+
+
