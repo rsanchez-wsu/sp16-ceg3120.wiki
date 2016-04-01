@@ -41,7 +41,7 @@ Team 4's Members:
 * Continue working Connection Class
 
 ### Milestone 7
-* Remaining rollover issues from previous Milestone(s):
+*** Remaining rollover issues from previous Milestone(s):**
 
 1. clean up code
 
@@ -49,7 +49,7 @@ Team 4's Members:
 
 3. continue to work on re-opened issues
 
-* Future milestone issues:
+*** Future milestone issues:**
 
 1. event handling for close connection of program
 
