@@ -41,7 +41,7 @@ Team 4's Members:
 * Continue working Connection Class
 
 ### Milestone 7
-* event handling for close connection of program
+* Event handling for close connection of program
 * Team 4's program functionality with database to be implemented with GUI code
 * Find a way for WindowBuilder extension to be used within Ivy
 * Merge with Team 4 and Master
