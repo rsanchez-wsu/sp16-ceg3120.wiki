@@ -41,15 +41,7 @@ Team 4's Members:
 * Continue working Connection Class
 
 ### Milestone 7
-* Remaining rollover issues from previous Milestone(s):
-
-1. clean up code
-2. delete unused branches
-3. continue to work on re-opened issues
-
-* Future milestone issues:
-
-1. event handling for close connection of program
-2. Team 4's program functionality with database to be implemented with GUI code
-3. Find a way for WindowBuilder extension to be used within Ivy
-4. Merge with Team 4 and Master
+* event handling for close connection of program
+* Team 4's program functionality with database to be implemented with GUI code
+* Find a way for WindowBuilder extension to be used within Ivy
+* Merge with Team 4 and Master
