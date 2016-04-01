@@ -74,3 +74,19 @@ Tyron Van Spall (tyronv)
  * Initiate Queries integration  
      * Find how other teams will be storing the queries
      * Use their method to display queries in the Queries history panel
+
+
+# Milestone 8
+
+ * Merge Master into our branch  
+     * Make sure our Usersettings is working correctly
+     * Get Preferences working
+     * Get Queries working
+     * Make sure all existing code is working properly
+ * Merge our Branch back into Master
+     * Resolve any further conflicts in case other teams have added more
+     * Resolve all findbug and checkstyle errors so the Master branch builds correctly
+ * Add pseudo button next to label on tab for users to close tabs with
+ * Initiate Queries integration  
+     * Find how other teams will be storing the queries
+     * Use their method to display queries in the Queries history panel
