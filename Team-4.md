@@ -60,3 +60,7 @@ Team 4's Members:
 * Sort Function
 * Continue error handling and redirection
 
+
+# Milestone 7
+* Fix the build so that it builds successfully
+
