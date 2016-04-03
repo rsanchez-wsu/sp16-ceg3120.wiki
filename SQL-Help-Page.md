@@ -1,6 +1,7 @@
-This is a brief SQL tutorial for the novice database programmer.
+This is a brief SQL help page for the novice database programmer.
 
 **What is SQL**
+
 SQL is a standard language for accessing and manipulating databases.
 
 **SQL Injection**
@@ -79,3 +80,28 @@ SELECT column_name(s)
 FROM table_name
 
 WHERE column_name LIKE pattern;
+
+**SQL Wildcard Characters**  A wildcard character can be used to substitute for any other character(s) in a string.
+
+%	A substitute for zero or more characters
+
+_	A substitute for a single character
+
+SELECT * FROM Inventory
+
+WHERE Sportswear LIKE 'jac%';
+
+**Between**  The BETWEEN operator is used to select values within a range.
+
+SELECT column_name(s)
+
+FROM table_name
+
+WHERE column_name BETWEEN value1 AND value2;
+
+**SQL Aliases**  SQL aliases are used to temporarily rename a table or a column heading.
+
+SELECT column_name AS alias_name
+
+FROM table_name;
+
