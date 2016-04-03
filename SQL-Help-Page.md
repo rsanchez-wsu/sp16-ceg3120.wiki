@@ -1,4 +1,7 @@
-This is a brief help page on some of the most basic SQL statements:
+This is a brief SQL tutorial for the novice database programmer.
+
+**What is SQL**
+SQL is a standard language for accessing and manipulating databases.
 
 **SQL Injection**
 
@@ -23,7 +26,7 @@ The NOT NULL constraint enforces a column to NOT accept NULL values. The NOT NUL
 The UNIQUE constraint uniquely identifies each record in a database table.  The UNIQUE and PRIMARY KEY constraints both provide a guarantee for uniqueness for a column or set of columns.  A PRIMARY KEY constraint automatically has a UNIQUE constraint defined on it.
 
 
-**SELECT**
+**SELECT**  The SELECT statement is used to select data from a database.
 
 SELECT _column_name_,_column_name_
 
@@ -31,7 +34,7 @@ FROM _table_name_;
 
 SELECT * FROM _table_name_;
 
-**WHERE**
+**WHERE**  The WHERE clause is used to filter records.
 
 SELECT _column_name,column_name_
 
@@ -39,7 +42,7 @@ FROM _table_name_
 
 WHERE _column_name operator value_;
 
-**AND**
+**AND**  The AND operator displays a record if both the first condition AND the second condition are true.
 
 SELECT * FROM _table_name_
 
@@ -47,7 +50,7 @@ WHERE _column_name_='value'
 
 AND _column_name_='value';
 
-**OR**
+**OR**  The OR operator displays a record if either the first condition OR the second condition is true.
 
 SELECT * FROM _table_name_
 
@@ -55,16 +58,24 @@ WHERE _column_name_='value'
 
 AND (_column_name_='value' OR _column_name_='value);
 
-**INSERT INTO**
+**INSERT INTO**  The INSERT INTO statement is used to insert new records in a table.
 
 INSERT INTO _table_name_
 
 VALUES (_value1,value2,value3_,...);
 
-**UPDATE**
+**UPDATE**  The UPDATE statement is used to update records in a table.
 
 UPDATE _table_name_
 
 SET _column1=value1,column2=value2_,...
 
 WHERE _some_column=some_value_;
+
+**Like**  The LIKE operator is used to search for a specified pattern in a column.
+
+SELECT column_name(s)
+
+FROM table_name
+
+WHERE column_name LIKE pattern;
