@@ -126,3 +126,11 @@ We will create a very basic GUI to run SQL statements in. Eventually this will b
 - Continue exception checking
 - Standardize the 3 different driver classes
 - Commit to master
+
+## Milestone 9 Proposal 
+
+**Goals**
+
+- Implement Drop table
+- Improve autocomplete
+- Improve code
