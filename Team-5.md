@@ -91,4 +91,13 @@ Merge back to master
 
 Implement and complete the remaining toolbar options
 
+# T5-M9
+
+Merge with Master
+
+Merge with team 3
+
+Complete the remaining toolbar options
+
+Finalize code for end of semester
 
