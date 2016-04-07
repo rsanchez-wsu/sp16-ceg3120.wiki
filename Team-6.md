@@ -45,3 +45,9 @@ Team 4's Members:
 * Team 4's program functionality with database to be implemented with GUI code
 * Find a way for WindowBuilder extension to be used within Ivy
 * Merge with Team 4 and Master
+
+### Milestone 8
+* Merge with Team 4 branch and possibly master.
+* Fix issue with miglayout and broken branch.
+* Have a way to display retrieved data from database in the GUI
+* Clean up connections tabs
