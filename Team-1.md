@@ -89,4 +89,13 @@ Tyron Van Spall (tyronv)
  * Add pseudo button next to label on tab for users to close tabs with
  * Initiate Queries integration  
      * Find how other teams will be storing the queries
-     * Use their method to display queries in the Queries history panel
+     * Use their method to display queries in the Queries history panel  
+
+
+# Milestone 9
+
+     * Re-merge Master into our branch to capture the new code added by other teams in Milestone 8  
+          * Make sure that all new code still works with ours
+     * Add our LayerUI for the close button in the tabbedPane
+          * add it to the tabbed object in the MasterGUI on the Master branch so all tabs close
+     * Merge our branch back into Master so everyone can have the new base code
