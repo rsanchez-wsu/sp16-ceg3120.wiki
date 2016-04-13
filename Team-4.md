@@ -64,3 +64,7 @@ Team 4's Members:
 # Milestone 7
 * Fix the build so that it builds successfully
 
+# Milestone 9
+* Fix the build so that it builds successfully
+* Merge with Master
+
